@@ -345,4 +345,3 @@ This repository was created for academic assignment submission.
 **Dataset:** Breast Cancer Wisconsin Diagnostic Dataset
 **Models:** Logistic Regression and SVM
 **Platform:** Jupyter Notebook / Python
-**Due Date:** 27 August 2026
